@@ -1,0 +1,368 @@
+{
+ "checkedAt": "2026-12-06T10:10:11.000Z",
+ "editionStart": "2026-12-06",
+ "editionEnd": "2026-12-12",
+ "notices": [
+  {
+   "id": "great-river-works",
+   "type": "work",
+   "title": "Great River to Reading: final paving ends today, Dec 6",
+   "area": "St. James",
+   "point": [
+    -77.955,
+    18.455
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 2",
+   "status": "Last day today, Sunday, Dec 6, 9 AM to 4 PM, delays expected",
+   "text": "The NWA said on Dec 2 that crews will lay the final layer of asphalt and pave the road shoulders between Reading and Great River from Thursday, Dec 3 to Sunday, Dec 6, between 9:00 AM and 4:00 PM each day. The NWA said motorists may encounter some delays, and that flag persons and police will direct traffic. No lane closure was announced. This is on the Montego Bay to Negril road. Allow extra time in both directions during those hours and confirm your pickup time with your driver.",
+   "source": "NWA",
+   "url": "https://nwa.gov.jm/news/minor-delays-expected-for-great-river-corridor-in-st-james/",
+   "second": [
+    "Gleaner report, Dec 2",
+    "https://jamaica-gleaner.com/article/news/20261202/roadworks-cause-delays-along-great-river-corridor-st-james"
+   ]
+  },
+  {
+   "id": "great-river",
+   "type": "work",
+   "title": "Great River approach",
+   "area": "St. James / Hanover",
+   "point": [
+    -77.973,
+    18.451
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Nov 16",
+   "status": "Congestion reported",
+   "text": "Local observation: this is where the backup can start heading toward Negril. Police separately reported daily buildups in both directions in the Great River area.",
+   "source": "Jamaica Observer / St. James police",
+   "url": "https://www.jamaicaobserver.com/2026/11/16/resources-needed-fight-traffic-snarls-says-mobay-cop/",
+   "second": [
+    "SPARK work reporting",
+    "https://jamaica-gleaner.com/article/news/20261111/govt-scrambles-ease-mobay-negril-road-chaos-ahead-winter-season"
+   ]
+  },
+  {
+   "id": "lucea",
+   "type": "work",
+   "title": "Lucea · Seaview Drive",
+   "area": "Hanover",
+   "point": [
+    -78.151,
+    18.455
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 2",
+   "status": "Single lane since Dec 4, 10 PM, until Dec 15",
+   "text": "The NWA said on Dec 2 that concrete paving on Seaview Drive in Lucea starts on Friday, Dec 4 at 10:00 PM, in two phases. First the lane carrying traffic from Riley Bridge toward Lucea is paved and then closed for four days while the concrete cures, with single lane access kept along the road. On Wednesday, Dec 9, traffic moves onto the new concrete and work starts on the lane from Lucea toward Montego Bay, which stays closed until Tuesday, Dec 15, when the NWA says full access returns. The NWA asked motorists to use alternative routes but did not name them. A Dec 1 Gleaner report quoted a Lucea councillor saying the bypass roads were started but not finished. Seaview Drive is on the Montego Bay to Negril road, so allow extra time in both directions and confirm your pickup time with your driver.",
+   "source": "NWA",
+   "url": "https://nwa.gov.jm/news/minor-delays-expected-for-great-river-corridor-in-st-james/",
+   "second": [
+    "Gleaner on the unfinished bypass roads, Dec 1",
+    "https://jamaica-gleaner.com/article/news/20261201/failure-deliver-bypass-roads-adding-luceas-traffic-issues"
+   ]
+  },
+  {
+   "id": "hopewell",
+   "type": "work",
+   "title": "Hopewell town: peak hour congestion",
+   "area": "Hanover",
+   "point": [
+    -78.025,
+    18.443
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 3",
+   "status": "Congestion reported at peak times",
+   "text": "The Gleaner reported on Dec 3 that Hopewell residents described daily traffic congestion in the town, worst at peak times, saying a trip through town that should take about 15 minutes can take 45 minutes to an hour. Residents blamed taxis and buses loading on the main road. This is a single report, not a closure notice. Hopewell is on the Montego Bay to Negril road, so allow extra time at peak hours.",
+   "source": "Jamaica Gleaner (single report)",
+   "url": "https://jamaica-gleaner.com/article/news/20261203/hopewell-residents-want-transport-centre-reopened-ease-daily-traffic"
+  },
+  {
+   "id": "negril-flood",
+   "type": "work",
+   "title": "Negril to Little London: flooding",
+   "area": "Westmoreland",
+   "point": [
+    -78.3,
+    18.26
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Nov 26",
+   "status": "Flooding reported, caution",
+   "text": "The Gleaner reported that heavy rain overnight and on the morning of Thursday, Nov 26 flooded sections of Westmoreland between Negril and Little London, including near the Texaco gas station in Negril. It reported single lane traffic in some areas and said some roadways could not be passed, without naming them. The road names came from social media videos and no official statement was included. No update on current conditions was found. Ask your driver to check the Negril end before you leave.",
+   "source": "Jamaica Gleaner (single report)",
+   "url": "https://jamaica-gleaner.com/article/news/20261126/heavy-rains-cause-flooding-sections-westmoreland"
+  },
+  {
+   "id": "negril-delays",
+   "type": "work",
+   "title": "Montego Bay to Negril travel time",
+   "area": "Hanover",
+   "point": [
+    -78.262,
+    18.402
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Nov 18",
+   "status": "Long delays reported",
+   "text": "A Nov 18 report, citing TVJ News, said some Montego Bay to Negril trips took up to four hours in recent days, against a usual hour and a half. Allow extra time and confirm your pickup time with your driver.",
+   "source": "Caribbean National Weekly / TVJ News",
+   "url": "https://www.caribbeannationalweekly.com/posts/lucea-roadworks-threaten-negrils-winter-tourism-season",
+   "second": [
+    "Observer, Nov 26: works ongoing, delays",
+    "https://www.jamaicaobserver.com/2026/11/26/negril-stakeholders-want-rail-service-link-town-montego-bay/"
+   ]
+  },
+  {
+   "id": "anchovy",
+   "type": "pothole",
+   "title": "Ramble to Anchovy corridor",
+   "area": "Hanover / St. James",
+   "point": [
+    -78.006,
+    18.394
+   ],
+   "trips": [
+    "west"
+   ],
+   "route": 1,
+   "date": "Nov 15",
+   "status": "Rough surface reported",
+   "text": "Potholes were reported from the Westmoreland/Hanover border through Ramble toward Anchovy. Temporary repairs were reported; do not assume the inland option is clear.",
+   "source": "Jamaica Observer",
+   "url": "https://www.jamaicaobserver.com/2026/11/15/bad-roads-hurting-south-coast-tourism/"
+  },
+  {
+   "id": "perimeter",
+   "type": "highway",
+   "title": "Montego Bay Perimeter Road",
+   "area": "St. James",
+   "point": [
+    -77.861,
+    18.465
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 5",
+   "status": "Ironshore to Bogue section scheduled to open Dec 11",
+   "text": "The Jamaica Observer reported on Dec 5 that the section of the Montego Bay Perimeter Road linking Ironshore to Bogue is scheduled to open to motorists on Friday, Dec 11. No opening date was given for other sections, and November reporting gave a later target for Long Hill. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
+   "source": "Jamaica Observer",
+   "url": "https://www.jamaicaobserver.com/2026/12/05/montego-bay-mayor-backs-naming-perimeter-road-chang/",
+   "second": [
+    "Observer, Nov 13: opening targets",
+    "https://www.jamaicaobserver.com/2026/11/13/night-work-not-answer/"
+   ]
+  },
+  {
+   "id": "st-james",
+   "type": "work",
+   "title": "West Green Avenue, Montego Bay",
+   "area": "St. James",
+   "point": [
+    -77.925,
+    18.4578
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 2",
+   "status": "Reopens to through traffic today, Sunday, Dec 6",
+   "text": "The NWA said on Dec 2 that no through traffic is allowed on West Green Avenue in Montego Bay from Wednesday, Dec 2, and that the road reopens to through traffic on Sunday, Dec 6. West Green Avenue links Howard Cooke Boulevard to Fairfield Road and the A.G.S. Coombs Highway. Residents of West Green and Catherine Hall can enter from the Fairfield Road end only; there is no access from the Howard Cooke side. No hours or detour routes were given. The NWA said the contractor is finishing the road ahead of its official opening next week. JIS separately reported that local pothole patching in St. James is expected mainly on Sundays.",
+   "source": "NWA",
+   "url": "https://nwa.gov.jm/news/road-closure-notice-for-west-green-avenue-st-james/",
+   "second": [
+    "Observer report, Dec 2",
+    "https://www.jamaicaobserver.com/2026/12/02/west-green-avenue-temporarily-closed-facilitate-montego-bay-road-project/"
+   ]
+  },
+  {
+   "id": "mobay-targets",
+   "type": "work",
+   "title": "Montego Bay works: finish targets",
+   "area": "St. James",
+   "point": [
+    -77.915,
+    18.472
+   ],
+   "trips": [
+    "west",
+    "north"
+   ],
+   "date": "Nov 13",
+   "status": "Works: finish targets reported",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. The mayor also said West Green Avenue would stay fully open through the holidays; since then the NWA has closed it to through traffic from Dec 2 until Sunday, Dec 6 (see the West Green Avenue notice). These are targets, not confirmed finishes. As of Dec 6, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "source": "Jamaica Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
+  },
+  {
+   "id": "kingston",
+   "type": "work",
+   "title": "Charles & Princess Streets",
+   "area": "Kingston",
+   "point": [
+    -76.7947,
+    17.9726
+   ],
+   "trips": [
+    "east"
+   ],
+   "date": "Nov 27",
+   "status": "Closed for 14 days from Nov 28",
+   "text": "The NWA said on Nov 27 that the intersection of Charles Street and Princess Street in downtown Kingston is closed for 14 days from Saturday, Nov 28, to repair damaged gratings. Princess Street stays open both ways and Charles Street westbound stays open. Traffic is being sent along Beeston Street, West Street, Rose Lane, Oxford Street, Drummond Street and Slipe Pen Road. Access to Kingston Public Hospital is not affected, but its parking lot access is. No hours or end date were given. This is a downtown city notice, not a confirmed airport-route closure.",
+   "source": "NWA / Jamaica Gleaner",
+   "url": "https://nwa.gov.jm/news/major-intersection-in-downtown-kingston-to-be-closed/",
+   "second": [
+    "Gleaner report, Nov 27",
+    "https://jamaica-gleaner.com/article/news/20261127/two-week-closure-planned-charles-and-princess-streets-intersection-downtown"
+   ]
+  },
+  {
+   "id": "south",
+   "type": "highway",
+   "title": "Southern Coastal Highway",
+   "area": "St. Thomas / Portland",
+   "point": [
+    -76.4007,
+    17.9098
+   ],
+   "trips": [
+    "east"
+   ],
+   "date": "Feb 18, 2025",
+   "status": "Project watch only",
+   "text": "The eastern Yallahs Bridge to Port Antonio package is tracked separately from the opened Harbour View to Yallahs Bridge section. No weekend closure inferred from the older project report.",
+   "source": "Jamaica Observer project report",
+   "url": "https://www.jamaicaobserver.com/2025/02/18/south-coast-highway-completed-2027/",
+   "second": [
+    "Official opening: Harbour View to Yallahs Bridge",
+    "https://opm.gov.jm/speech/official-opening-of-the-southern-coastal-highway-improvement-project-schip-partb-ii-harbour-view-to-yallahs-bridge"
+   ]
+  },
+  {
+   "id": "port-antonio-nut-hall",
+   "type": "pothole",
+   "title": "Port Antonio: Nut Hall Road",
+   "area": "Portland",
+   "point": [
+    -76.457,
+    18.178
+   ],
+   "trips": [
+    "east"
+   ],
+   "date": "Nov 24",
+   "status": "Rough surface reported",
+   "text": "The Gleaner reported residents and a taxi operator complaining about the poor state of Nut Hall Road, the short road to Port Antonio Hospital that also serves as the alternative route in town. A councillor said repair work was expected to begin before the end of 2026. This is a single report about a road inside Port Antonio, not a closure notice.",
+   "source": "Jamaica Gleaner (single report)",
+   "url": "https://jamaica-gleaner.com/article/news/20261125/poor-road-condition-frustrates-port-antonio-hospital-users"
+  },
+  {
+   "id": "bog",
+   "type": "work",
+   "title": "Bog Walk Gorge",
+   "area": "St. Catherine",
+   "point": [
+    -77.011,
+    18.078
+   ],
+   "trips": [],
+   "date": "Nov 17",
+   "status": "Reopened / caution reported",
+   "text": "The NWA said two-lane traffic had resumed after a landslide, but warned motorists to use caution. This is a weather-related incident, not a current closure claim.",
+   "source": "Radio Jamaica News / NWA",
+   "url": "https://radiojamaicanewsonline.com/local/bog-walk-gorge-reopened-but-nwa-urges-continued-caution"
+  },
+  {
+   "id": "blue",
+   "type": "work",
+   "title": "Blue Diamond / Ironshore",
+   "area": "St. James",
+   "point": [
+    -77.849,
+    18.5168
+   ],
+   "trips": [
+    "north"
+   ],
+   "date": "Nov 18",
+   "status": "Widening reported",
+   "text": "JIS lists the Blue Diamond widening in its St. James traffic plan. Police separately flagged Ironshore as a peak-hour bottleneck. No weekend lane schedule was confirmed.",
+   "source": "Jamaica Information Service",
+   "url": "https://jis.gov.jm/traffic-management-plan-being-implemented-to-ease-congestion-in-st-james/",
+   "second": [
+    "Nov 16 police report",
+    "https://www.jamaicaobserver.com/2026/11/16/resources-needed-fight-traffic-snarls-says-mobay-cop/"
+   ]
+  },
+  {
+   "id": "rose",
+   "type": "work",
+   "title": "Rose Hall / Elegant Corridor",
+   "area": "St. James",
+   "point": [
+    -77.812,
+    18.521
+   ],
+   "trips": [
+    "north"
+   ],
+   "date": "Nov 18",
+   "status": "Congestion / works reported",
+   "text": "JIS reports traffic measures linked to the Western Water Resilience project on the Elegant Corridor. The Observer reported slowdowns around Coral Gardens and showed a pile-up on Rose Hall main road. This is not a closure notice.",
+   "source": "Jamaica Information Service",
+   "url": "https://jis.gov.jm/traffic-management-plan-being-implemented-to-ease-congestion-in-st-james/",
+   "second": [
+    "Nov 16 traffic report",
+    "https://www.jamaicaobserver.com/2026/11/16/resources-needed-fight-traffic-snarls-says-mobay-cop/"
+   ]
+  }
+ ],
+ "briefings": {
+  "west": {
+   "tipTitle": "Main bottleneck: Great River to Lucea",
+   "daytip": "Final paving between Reading and Great River runs 9 AM to 4 PM today, Sunday, Dec 6, its last scheduled day, and the NWA expects delays. Seaview Drive in Lucea has a single lane until Dec 15; confirm with your driver.",
+   "returntip": "Lucea is a two way pinch point, with a single lane on Seaview Drive until Dec 15, and paving between Great River and Reading runs until 4 PM today, Dec 6. Ask your driver to check both before setting your pickup time for MBJ.",
+   "sunday": "St. James patching is also planned mainly on Sundays."
+  },
+  "north": {
+   "tipTitle": "Check Rose Hall first",
+   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
+   "returntip": "Ask your driver to recheck the Rose Hall and Ironshore approach to MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
+   "sunday": "St. James patching is also planned mainly on Sundays."
+  },
+  "east": {
+   "tipTitle": "Check eastern coast access",
+   "daytip": "Ask your driver to confirm the southeast coastal route and any current works before leaving.",
+   "returntip": "Confirm eastern coastal conditions before settling on an airport pickup time.",
+   "sunday": "Recheck coastal access after heavy rain."
+  }
+ },
+ "today": [
+  "Montego Bay to Negril: the NWA says today, Sunday, Dec 6, is the last day of final paving between Reading and Great River, 9 AM to 4 PM, with delays expected. In Montego Bay, the NWA says West Green Avenue reopens to through traffic today.",
+  "Lucea: the NWA says Seaview Drive stays single lane until full access returns on Tuesday, Dec 15. In Montego Bay, the Observer reported on Dec 5 that the Perimeter Road section from Ironshore to Bogue is scheduled to open on Friday, Dec 11.",
+  "Weather and power: no active Met Service watch or warning was found in news reports, and no planned outage was found on jpsco.com (checked Dec 6, 5:10 AM Jamaica time)."
+ ],
+ "weather": {
+  "items": [],
+  "none": "No active Met Service watch or warning was found in news reports (Dec 6, 5:10 AM Jamaica time). The Met Service website did not show its current alerts when we checked. Check metservice.gov.jm or ask your host or driver before you go."
+ },
+ "power": {
+  "items": [],
+  "none": "No planned outage for Dec 6 to Dec 9 was found on jpsco.com, and no large outage was found in news reports (Dec 6, 5:10 AM Jamaica time). JPS posts its outage schedule on its X page (@myJPSonline) and the MyJPS app, which we could not check. Ask your host before you go."
+ }
+}

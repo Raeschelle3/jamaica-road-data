@@ -1,30 +1,8 @@
 {
- "checkedAt": "2026-12-06T10:10:11.000Z",
- "editionStart": "2026-12-06",
- "editionEnd": "2026-12-12",
+ "checkedAt": "2026-12-08T19:44:54.000Z",
+ "editionStart": "2026-12-08",
+ "editionEnd": "2026-12-14",
  "notices": [
-  {
-   "id": "great-river-works",
-   "type": "work",
-   "title": "Great River to Reading: final paving ends today, Dec 6",
-   "area": "St. James",
-   "point": [
-    -77.955,
-    18.455
-   ],
-   "trips": [
-    "west"
-   ],
-   "date": "Dec 2",
-   "status": "Last day today, Sunday, Dec 6, 9 AM to 4 PM, delays expected",
-   "text": "The NWA said on Dec 2 that crews will lay the final layer of asphalt and pave the road shoulders between Reading and Great River from Thursday, Dec 3 to Sunday, Dec 6, between 9:00 AM and 4:00 PM each day. The NWA said motorists may encounter some delays, and that flag persons and police will direct traffic. No lane closure was announced. This is on the Montego Bay to Negril road. Allow extra time in both directions during those hours and confirm your pickup time with your driver.",
-   "source": "NWA",
-   "url": "https://nwa.gov.jm/news/minor-delays-expected-for-great-river-corridor-in-st-james/",
-   "second": [
-    "Gleaner report, Dec 2",
-    "https://jamaica-gleaner.com/article/news/20261202/roadworks-cause-delays-along-great-river-corridor-st-james"
-   ]
-  },
   {
    "id": "great-river",
    "type": "work",
@@ -169,28 +147,6 @@
    ]
   },
   {
-   "id": "st-james",
-   "type": "work",
-   "title": "West Green Avenue, Montego Bay",
-   "area": "St. James",
-   "point": [
-    -77.925,
-    18.4578
-   ],
-   "trips": [
-    "west"
-   ],
-   "date": "Dec 2",
-   "status": "Reopens to through traffic today, Sunday, Dec 6",
-   "text": "The NWA said on Dec 2 that no through traffic is allowed on West Green Avenue in Montego Bay from Wednesday, Dec 2, and that the road reopens to through traffic on Sunday, Dec 6. West Green Avenue links Howard Cooke Boulevard to Fairfield Road and the A.G.S. Coombs Highway. Residents of West Green and Catherine Hall can enter from the Fairfield Road end only; there is no access from the Howard Cooke side. No hours or detour routes were given. The NWA said the contractor is finishing the road ahead of its official opening next week. JIS separately reported that local pothole patching in St. James is expected mainly on Sundays.",
-   "source": "NWA",
-   "url": "https://nwa.gov.jm/news/road-closure-notice-for-west-green-avenue-st-james/",
-   "second": [
-    "Observer report, Dec 2",
-    "https://www.jamaicaobserver.com/2026/12/02/west-green-avenue-temporarily-closed-facilitate-montego-bay-road-project/"
-   ]
-  },
-  {
    "id": "mobay-targets",
    "type": "work",
    "title": "Montego Bay works: finish targets",
@@ -205,7 +161,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. The mayor also said West Green Avenue would stay fully open through the holidays; since then the NWA has closed it to through traffic from Dec 2 until Sunday, Dec 6 (see the West Green Avenue notice). These are targets, not confirmed finishes. As of Dec 6, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. The mayor also said West Green Avenue would stay fully open through the holidays; since then the NWA closed it to through traffic from Dec 2 to Dec 6, and we found no newer report on it. These are targets, not confirmed finishes. As of Dec 8, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -335,8 +291,8 @@
  "briefings": {
   "west": {
    "tipTitle": "Main bottleneck: Great River to Lucea",
-   "daytip": "Final paving between Reading and Great River runs 9 AM to 4 PM today, Sunday, Dec 6, its last scheduled day, and the NWA expects delays. Seaview Drive in Lucea has a single lane until Dec 15; confirm with your driver.",
-   "returntip": "Lucea is a two way pinch point, with a single lane on Seaview Drive until Dec 15, and paving between Great River and Reading runs until 4 PM today, Dec 6. Ask your driver to check both before setting your pickup time for MBJ.",
+   "daytip": "Seaview Drive in Lucea has a single lane until Dec 15, per the NWA, so expect delays there. Ask your driver to check Great River and Hopewell at peak hours before you leave.",
+   "returntip": "Lucea is a two way pinch point, with a single lane on Seaview Drive until Dec 15. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
   "north": {
@@ -353,16 +309,16 @@
   }
  },
  "today": [
-  "Montego Bay to Negril: the NWA says today, Sunday, Dec 6, is the last day of final paving between Reading and Great River, 9 AM to 4 PM, with delays expected. In Montego Bay, the NWA says West Green Avenue reopens to through traffic today.",
-  "Lucea: the NWA says Seaview Drive stays single lane until full access returns on Tuesday, Dec 15. In Montego Bay, the Observer reported on Dec 5 that the Perimeter Road section from Ironshore to Bogue is scheduled to open on Friday, Dec 11.",
-  "Weather and power: no active Met Service watch or warning was found in news reports, and no planned outage was found on jpsco.com (checked Dec 6, 5:10 AM Jamaica time)."
+  "Montego Bay to Negril: the NWA says Seaview Drive in Lucea stays single lane until full access returns on Tuesday, Dec 15. Expect delays and ask your driver about Great River and Hopewell at peak hours.",
+  "Montego Bay: the Observer reported on Dec 5 that the Perimeter Road section from Ironshore to Bogue is scheduled to open on Friday, Dec 11. Ask your driver whether it is open before you plan around it.",
+  "Weather and power: no active Met Service watch or warning was found in news reports, and no planned outage was found in news reports (checked Dec 8, 2:55 PM Jamaica time)."
  ],
  "weather": {
   "items": [],
-  "none": "No active Met Service watch or warning was found in news reports (Dec 6, 5:10 AM Jamaica time). The Met Service website did not show its current alerts when we checked. Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "No active Met Service watch or warning was found in news reports (Dec 8, 2:55 PM Jamaica time). The Met Service website was not checked directly. Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage for Dec 6 to Dec 9 was found on jpsco.com, and no large outage was found in news reports (Dec 6, 5:10 AM Jamaica time). JPS posts its outage schedule on its X page (@myJPSonline) and the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage was found in news reports and no large outage was found (Dec 8, 2:55 PM Jamaica time). JPS posts its outage schedule at jpsco.com, on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

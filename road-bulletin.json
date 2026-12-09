@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-08T19:44:54.000Z",
- "editionStart": "2026-12-08",
- "editionEnd": "2026-12-14",
+ "checkedAt": "2026-12-09T09:59:42.000Z",
+ "editionStart": "2026-12-09",
+ "editionEnd": "2026-12-15",
  "notices": [
   {
    "id": "great-river",
@@ -37,14 +37,14 @@
    "trips": [
     "west"
    ],
-   "date": "Dec 2",
-   "status": "Single lane since Dec 4, 10 PM, until Dec 15",
-   "text": "The NWA said on Dec 2 that concrete paving on Seaview Drive in Lucea starts on Friday, Dec 4 at 10:00 PM, in two phases. First the lane carrying traffic from Riley Bridge toward Lucea is paved and then closed for four days while the concrete cures, with single lane access kept along the road. On Wednesday, Dec 9, traffic moves onto the new concrete and work starts on the lane from Lucea toward Montego Bay, which stays closed until Tuesday, Dec 15, when the NWA says full access returns. The NWA asked motorists to use alternative routes but did not name them. A Dec 1 Gleaner report quoted a Lucea councillor saying the bypass roads were started but not finished. Seaview Drive is on the Montego Bay to Negril road, so allow extra time in both directions and confirm your pickup time with your driver.",
+   "date": "Dec 7",
+   "status": "Single lane, delays until about Dec 15",
+   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, is down to single lane access for about the next eight days while the contractor finishes a concrete road, and that motorists are experiencing significant delays. Traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights; traffic leaving Lucea toward Riley Bridge uses Seaview Drive. Its Dec 2 notice said full access returns on Tuesday, Dec 15. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
    "source": "NWA",
-   "url": "https://nwa.gov.jm/news/minor-delays-expected-for-great-river-corridor-in-st-james/",
+   "url": "https://nwa.gov.jm/news/traffic-delays-for-seaview-drive-lucea-hanover/",
    "second": [
-    "Gleaner on the unfinished bypass roads, Dec 1",
-    "https://jamaica-gleaner.com/article/news/20261201/failure-deliver-bypass-roads-adding-luceas-traffic-issues"
+    "Gleaner report, Dec 8",
+    "https://jamaica-gleaner.com/article/news/20261208/nwa-advises-motorists-traffic-delays-lucea"
    ]
   },
   {
@@ -136,14 +136,14 @@
    "trips": [
     "west"
    ],
-   "date": "Dec 5",
-   "status": "Ironshore to Bogue section scheduled to open Dec 11",
-   "text": "The Jamaica Observer reported on Dec 5 that the section of the Montego Bay Perimeter Road linking Ironshore to Bogue is scheduled to open to motorists on Friday, Dec 11. No opening date was given for other sections, and November reporting gave a later target for Long Hill. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
+   "date": "Dec 8",
+   "status": "Section expected to open this week",
+   "text": "The Jamaica Observer reported on Dec 8 that a major section of the Montego Bay Perimeter Road is expected to open this week, giving motorists another route between Ironshore and Fairfield. A Dec 5 Observer report gave Friday, Dec 11 for the Ironshore to Bogue section. No other sections have an opening date. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
    "source": "Jamaica Observer",
-   "url": "https://www.jamaicaobserver.com/2026/12/05/montego-bay-mayor-backs-naming-perimeter-road-chang/",
+   "url": "https://www.jamaicaobserver.com/2026/12/08/perimeter-road-fuel-mobays-next-growth-phase/",
    "second": [
-    "Observer, Nov 13: opening targets",
-    "https://www.jamaicaobserver.com/2026/11/13/night-work-not-answer/"
+    "Observer, Dec 5: Dec 11 opening",
+    "https://www.jamaicaobserver.com/2026/12/05/montego-bay-mayor-backs-naming-perimeter-road-chang/"
    ]
   },
   {
@@ -161,7 +161,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. The mayor also said West Green Avenue would stay fully open through the holidays; since then the NWA closed it to through traffic from Dec 2 to Dec 6, and we found no newer report on it. These are targets, not confirmed finishes. As of Dec 8, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 9, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -286,18 +286,36 @@
     "Nov 16 traffic report",
     "https://www.jamaicaobserver.com/2026/11/16/resources-needed-fight-traffic-snarls-says-mobay-cop/"
    ]
+  },
+  {
+   "id": "ocho-rios-christmas",
+   "type": "work",
+   "title": "Ocho Rios: Christmas traffic changes",
+   "area": "St. Ann",
+   "point": [
+    -77.104,
+    18.407
+   ],
+   "trips": [
+    "north"
+   ],
+   "date": "Dec 8",
+   "status": "Market Street closed to vehicles from Dec 14",
+   "text": "IRIE FM reported on Dec 8 that the St. Ann mayor said holiday traffic changes in Ocho Rios run from Monday, Dec 14 to Jan 2. Market Street will be closed to vehicles, and vehicles leaving Eight Rivers Plaza may turn right toward Buckfield. Other changes were mentioned but not listed. This is a single report. If your hotel or stop is in Ocho Rios town, ask your driver about the best way in.",
+   "source": "IRIE FM (single report)",
+   "url": "https://iriefm.net/ocho-rios-to-implement-traffic-changes-for-yuletide-season/"
   }
  ],
  "briefings": {
   "west": {
    "tipTitle": "Main bottleneck: Great River to Lucea",
-   "daytip": "Seaview Drive in Lucea has a single lane until Dec 15, per the NWA, so expect delays there. Ask your driver to check Great River and Hopewell at peak hours before you leave.",
-   "returntip": "Lucea is a two way pinch point, with a single lane on Seaview Drive until Dec 15. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
+   "daytip": "Seaview Drive in Lucea is single lane until about Dec 15, and the NWA reports significant delays there. Ask your driver about Great River and Hopewell at peak hours, or the NWA's suggested route through Savanna la Mar.",
+   "returntip": "Lucea is a two way pinch point, with a single lane on Seaview Drive until about Dec 15. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
   "north": {
    "tipTitle": "Check Rose Hall first",
-   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
+   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ. In Ocho Rios, Market Street closes to vehicles from Dec 14 for the holidays, per a radio report.",
    "returntip": "Ask your driver to recheck the Rose Hall and Ironshore approach to MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -309,16 +327,16 @@
   }
  },
  "today": [
-  "Montego Bay to Negril: the NWA says Seaview Drive in Lucea stays single lane until full access returns on Tuesday, Dec 15. Expect delays and ask your driver about Great River and Hopewell at peak hours.",
-  "Montego Bay: the Observer reported on Dec 5 that the Perimeter Road section from Ironshore to Bogue is scheduled to open on Friday, Dec 11. Ask your driver whether it is open before you plan around it.",
-  "Weather and power: no active Met Service watch or warning was found in news reports, and no planned outage was found in news reports (checked Dec 8, 2:55 PM Jamaica time)."
+  "Montego Bay to Negril: the NWA says Seaview Drive in Lucea is single lane until about Dec 15, with significant delays. Allow extra time and ask your driver about Great River, Hopewell or the route through Savanna la Mar.",
+  "Montego Bay: the Observer reported on Dec 8 that a Perimeter Road section between Ironshore and Fairfield is expected to open this week. Ask your driver whether it is open before you plan around it.",
+  "Weather and power: the Met Service alert feed showed no active watch or warning, and no planned or large JPS outage was found in news reports (checked Dec 9, 4:59 AM Jamaica time)."
  ],
  "weather": {
   "items": [],
-  "none": "No active Met Service watch or warning was found in news reports (Dec 8, 2:55 PM Jamaica time). The Met Service website was not checked directly. Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "The Met Service alert feed showed no active watch, warning or advisory (checked Dec 9, 4:59 AM Jamaica time; feed last updated Dec 8, 7:51 PM). Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage was found in news reports and no large outage was found (Dec 8, 2:55 PM Jamaica time). JPS posts its outage schedule at jpsco.com, on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage and no large outage was found in news reports (Dec 9, 4:59 AM Jamaica time). The JPS outages page lists no schedule; JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-10T09:58:38.000Z",
- "editionStart": "2026-12-10",
- "editionEnd": "2026-12-16",
+ "checkedAt": "2026-12-11T09:59:01.000Z",
+ "editionStart": "2026-12-11",
+ "editionEnd": "2026-12-17",
  "notices": [
   {
    "id": "great-river",
@@ -138,7 +138,7 @@
    ],
    "date": "Dec 8",
    "status": "Section expected to open this week",
-   "text": "The Jamaica Observer reported on Dec 8 that a major section of the Montego Bay Perimeter Road is expected to open this week, giving motorists another route between Ironshore and Fairfield. A Dec 5 Observer report gave Friday, Dec 11 for the Ironshore to Bogue section. No other sections have an opening date, and as of Dec 10 we found no report that it has opened. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
+   "text": "The Jamaica Observer reported on Dec 8 that a major section of the Montego Bay Perimeter Road is expected to open this week, giving motorists another route between Ironshore and Fairfield. A Dec 5 Observer report gave Friday, Dec 11 for the Ironshore to Bogue section. No other sections have an opening date, and as of the morning of Dec 11 we found no report that it has opened. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
    "source": "Jamaica Observer",
    "url": "https://www.jamaicaobserver.com/2026/12/08/perimeter-road-fuel-mobays-next-growth-phase/",
    "second": [
@@ -161,9 +161,28 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 10, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 11, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
+  },
+  {
+   "id": "mbj-airport",
+   "type": "work",
+   "title": "MBJ airport: allow extra time",
+   "area": "St. James",
+   "point": [
+    -77.913,
+    18.503
+   ],
+   "trips": [
+    "west",
+    "north"
+   ],
+   "date": "Dec 10",
+   "status": "Airport asks for extra time",
+   "text": "The Gleaner reported on Dec 10 that Sangster International Airport asks travellers to allow extra time because of ongoing road projects across Montego Bay. A new Western Access Road entrance and exit off Godfrey Dyer Boulevard is due to open ahead of the winter season, but no opening date was given. Drivers collecting arriving passengers are asked to use the short term parking lot instead of circling the access roads. The airport expects Dec 19 and Dec 26 to be among the busiest days.",
+   "source": "Jamaica Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261210/ready-winter-rush"
   },
   {
    "id": "kingston",
@@ -315,7 +334,7 @@
   },
   "north": {
    "tipTitle": "Check Rose Hall first",
-   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ. In Ocho Rios, Market Street closes to vehicles from Dec 14 for the holidays, per a radio report.",
+   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ, and the airport asks travellers to allow extra time. In Ocho Rios, Market Street closes to vehicles from Dec 14 for the holidays, per a radio report.",
    "returntip": "Ask your driver to recheck the Rose Hall and Ironshore approach to MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -328,25 +347,25 @@
  },
  "today": [
   "Montego Bay to Negril: the NWA says Seaview Drive in Lucea is single lane until about Dec 15, with significant delays. Allow extra time and ask your driver about Great River, Hopewell or the route through Savanna la Mar.",
-  "Montego Bay: the Observer said a Perimeter Road section between Ironshore and Fairfield should open this week, with Friday, Dec 11 given for Ironshore to Bogue. No opening was confirmed yet, so ask your driver before you plan around it.",
-  "Weather and power: the Met Service has a wind and waves advisory for south coast waters until 7 PM today, so check boat trips. No planned or large JPS outage was found (checked Dec 10, 4:58 AM Jamaica time)."
+  "Montego Bay airport: MBJ asks travellers to allow extra time because of road works around the city (Gleaner, Dec 10). The Perimeter Road section due Friday, Dec 11 had no confirmed opening this morning, so ask your driver.",
+  "Weather and power: the Met Service wind and waves advisory for south coast waters ends at 7 AM today, so check early boat trips. No planned or large JPS outage was found (checked Dec 11, 4:58 AM Jamaica time)."
  ],
  "weather": {
   "items": [
    {
     "title": "Strong Wind and Large Waves Advisory",
-    "area": "South coast waters, Pedro Bank and Morant Bank",
-    "date": "Dec 9",
-    "time": "Issued 4:06 PM, ends Dec 10, 7:00 PM Jamaica time",
-    "text": "The Met Service issued an advisory for strong winds and large waves offshore and in south coast waters. It is for boats at sea, not for roads. If you have a boat trip or catamaran tour on the south coast today, check with the operator before you go.",
+    "area": "Pedro Bank and south coast waters",
+    "date": "Dec 10",
+    "time": "Issued Dec 10, 3:52 PM, ends Dec 11, 7:00 AM Jamaica time",
+    "text": "The Met Service renewed its advisory for strong winds and large waves offshore and in south coast waters, with waves up to about 2 metres. It is for boats at sea, not for roads. If you have an early boat trip or catamaran tour on the south coast, check with the operator before you go.",
     "source": "Meteorological Service of Jamaica",
     "url": "https://alert.metservice.gov.jm/capfeed.php"
    }
   ],
-  "none": "No other active watch or warning was in the Met Service alert feed (checked Dec 10, 4:58 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "No other active watch or warning was in the Met Service alert feed (checked Dec 11, 4:58 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found in news reports (Dec 10, 4:58 AM Jamaica time). The Observer reported on Dec 10 that the energy minister called daily JPS interruptions unacceptable, and Negril hoteliers have complained of unsteady service. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage and no large outage was found in news reports (Dec 11, 4:58 AM Jamaica time). The Gleaner reported on Dec 11 that the regulator is acting on Westmoreland power complaints, including frequent outages in Negril and Savanna la Mar. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

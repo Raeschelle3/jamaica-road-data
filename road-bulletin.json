@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-11T09:59:01.000Z",
- "editionStart": "2026-12-11",
- "editionEnd": "2026-12-17",
+ "checkedAt": "2026-12-12T09:58:36.000Z",
+ "editionStart": "2026-12-12",
+ "editionEnd": "2026-12-18",
  "notices": [
   {
    "id": "great-river",
@@ -134,16 +134,17 @@
     18.465
    ],
    "trips": [
-    "west"
+    "west",
+    "north"
    ],
-   "date": "Dec 8",
-   "status": "Section expected to open this week",
-   "text": "The Jamaica Observer reported on Dec 8 that a major section of the Montego Bay Perimeter Road is expected to open this week, giving motorists another route between Ironshore and Fairfield. A Dec 5 Observer report gave Friday, Dec 11 for the Ironshore to Bogue section. No other sections have an opening date, and as of the morning of Dec 11 we found no report that it has opened. Until it opens, this is a construction watch, not an available bypass in this planner. Ask your driver whether it is open before you plan around it.",
+   "date": "Dec 12",
+   "status": "Ironshore to Fairfield section opened Dec 11",
+   "text": "The Jamaica Observer reported on Dec 12 that the Ironshore to Fairfield section of the Montego Bay Perimeter Road, about 15 km, opened at 5 PM on Friday, Dec 11. It gives another way between Ironshore and Fairfield that avoids central Montego Bay. No toll is charged until the law for it is passed. The remaining sections, including the Long Hill Bypass, are targeted for April 2027. This is a new road, so ask your driver whether it suits your trip and how traffic is moving on it.",
    "source": "Jamaica Observer",
-   "url": "https://www.jamaicaobserver.com/2026/12/08/perimeter-road-fuel-mobays-next-growth-phase/",
+   "url": "https://www.jamaicaobserver.com/2026/12/12/56-b-mobay-bypass-opens/",
    "second": [
-    "Observer, Dec 5: Dec 11 opening",
-    "https://www.jamaicaobserver.com/2026/12/05/montego-bay-mayor-backs-naming-perimeter-road-chang/"
+    "Gleaner, Dec 11: opening ceremony",
+    "https://jamaica-gleaner.com/article/news/20261211/holness-perimeter-road-ease-montego-bay-traffic-congestion"
    ]
   },
   {
@@ -161,7 +162,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 11, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 12, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -183,28 +184,6 @@
    "text": "The Gleaner reported on Dec 10 that Sangster International Airport asks travellers to allow extra time because of ongoing road projects across Montego Bay. A new Western Access Road entrance and exit off Godfrey Dyer Boulevard is due to open ahead of the winter season, but no opening date was given. Drivers collecting arriving passengers are asked to use the short term parking lot instead of circling the access roads. The airport expects Dec 19 and Dec 26 to be among the busiest days.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261210/ready-winter-rush"
-  },
-  {
-   "id": "kingston",
-   "type": "work",
-   "title": "Charles & Princess Streets",
-   "area": "Kingston",
-   "point": [
-    -76.7947,
-    17.9726
-   ],
-   "trips": [
-    "east"
-   ],
-   "date": "Nov 27",
-   "status": "Closed for 14 days from Nov 28",
-   "text": "The NWA said on Nov 27 that the intersection of Charles Street and Princess Street in downtown Kingston is closed for 14 days from Saturday, Nov 28, to repair damaged gratings. Princess Street stays open both ways and Charles Street westbound stays open. Traffic is being sent along Beeston Street, West Street, Rose Lane, Oxford Street, Drummond Street and Slipe Pen Road. Access to Kingston Public Hospital is not affected, but its parking lot access is. No hours or end date were given. This is a downtown city notice, not a confirmed airport-route closure.",
-   "source": "NWA / Jamaica Gleaner",
-   "url": "https://nwa.gov.jm/news/major-intersection-in-downtown-kingston-to-be-closed/",
-   "second": [
-    "Gleaner report, Nov 27",
-    "https://jamaica-gleaner.com/article/news/20261127/two-week-closure-planned-charles-and-princess-streets-intersection-downtown"
-   ]
   },
   {
    "id": "south",
@@ -334,7 +313,7 @@
   },
   "north": {
    "tipTitle": "Check Rose Hall first",
-   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ, and the airport asks travellers to allow extra time. In Ocho Rios, Market Street closes to vehicles from Dec 14 for the holidays, per a radio report.",
+   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ, and the airport asks travellers to allow extra time. The new Perimeter Road section from Ironshore to Fairfield opened on Dec 11. In Ocho Rios, Market Street closes to vehicles from Dec 14 for the holidays, per a radio report.",
    "returntip": "Ask your driver to recheck the Rose Hall and Ironshore approach to MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -347,25 +326,15 @@
  },
  "today": [
   "Montego Bay to Negril: the NWA says Seaview Drive in Lucea is single lane until about Dec 15, with significant delays. Allow extra time and ask your driver about Great River, Hopewell or the route through Savanna la Mar.",
-  "Montego Bay airport: MBJ asks travellers to allow extra time because of road works around the city (Gleaner, Dec 10). The Perimeter Road section due Friday, Dec 11 had no confirmed opening this morning, so ask your driver.",
-  "Weather and power: the Met Service wind and waves advisory for south coast waters ends at 7 AM today, so check early boat trips. No planned or large JPS outage was found (checked Dec 11, 4:58 AM Jamaica time)."
+  "Montego Bay: the Ironshore to Fairfield section of the new Perimeter Road opened on Dec 11 (Observer, Dec 12), with no toll for now. MBJ still asks travellers to allow extra time for road works, so ask your driver about the best route.",
+  "Weather and power: no active Met Service watch or warning was shown, and the south coast wind and waves advisory has ended. No planned or large JPS outage was found (checked Dec 12, 4:58 AM Jamaica time)."
  ],
  "weather": {
-  "items": [
-   {
-    "title": "Strong Wind and Large Waves Advisory",
-    "area": "Pedro Bank and south coast waters",
-    "date": "Dec 10",
-    "time": "Issued Dec 10, 3:52 PM, ends Dec 11, 7:00 AM Jamaica time",
-    "text": "The Met Service renewed its advisory for strong winds and large waves offshore and in south coast waters, with waves up to about 2 metres. It is for boats at sea, not for roads. If you have an early boat trip or catamaran tour on the south coast, check with the operator before you go.",
-    "source": "Meteorological Service of Jamaica",
-    "url": "https://alert.metservice.gov.jm/capfeed.php"
-   }
-  ],
-  "none": "No other active watch or warning was in the Met Service alert feed (checked Dec 11, 4:58 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
+  "items": [],
+  "none": "No active watch, warning or advisory was shown on the Met Service alert page (checked Dec 12, 4:58 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found in news reports (Dec 11, 4:58 AM Jamaica time). The Gleaner reported on Dec 11 that the regulator is acting on Westmoreland power complaints, including frequent outages in Negril and Savanna la Mar. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage and no large outage was found in news reports (Dec 12, 4:58 AM Jamaica time). The Gleaner reported on Dec 11 that the regulator is acting on Westmoreland power complaints, including frequent outages in Negril and Savanna la Mar. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

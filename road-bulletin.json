@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-12T09:58:36.000Z",
- "editionStart": "2026-12-12",
- "editionEnd": "2026-12-18",
+ "checkedAt": "2026-12-13T10:04:01.000Z",
+ "editionStart": "2026-12-13",
+ "editionEnd": "2026-12-19",
  "notices": [
   {
    "id": "great-river",
@@ -162,7 +162,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 12, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 13, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -319,7 +319,7 @@
   },
   "east": {
    "tipTitle": "Check eastern coast access",
-   "daytip": "Ask your driver to confirm the southeast coastal route and any current works before leaving.",
+   "daytip": "Ask your driver to confirm the southeast coastal route and any current works before leaving. The Met Service expects strong winds over southern parishes and hilly areas from Sunday, Dec 13 to Tuesday, Dec 15.",
    "returntip": "Confirm eastern coastal conditions before settling on an airport pickup time.",
    "sunday": "Recheck coastal access after heavy rain."
   }
@@ -327,14 +327,24 @@
  "today": [
   "Montego Bay to Negril: the NWA says Seaview Drive in Lucea is single lane until about Dec 15, with significant delays. Allow extra time and ask your driver about Great River, Hopewell or the route through Savanna la Mar.",
   "Montego Bay: the Ironshore to Fairfield section of the new Perimeter Road opened on Dec 11 (Observer, Dec 12), with no toll for now. MBJ still asks travellers to allow extra time for road works, so ask your driver about the best route.",
-  "Weather and power: no active Met Service watch or warning was shown, and the south coast wind and waves advisory has ended. No planned or large JPS outage was found (checked Dec 12, 4:58 AM Jamaica time)."
+  "Weather: the Met Service expects strong winds over southern parishes and hilly areas from today, Dec 13, through Tuesday, Dec 15 (IRIE FM and Observer, Dec 11). No planned or large JPS outage was found (checked Dec 13, 5:05 AM Jamaica time)."
  ],
  "weather": {
-  "items": [],
-  "none": "No active watch, warning or advisory was shown on the Met Service alert page (checked Dec 12, 4:58 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
+  "items": [
+   {
+    "title": "Strong winds expected Sunday to Tuesday",
+    "area": "Southern parishes and hilly areas",
+    "date": "Dec 11",
+    "time": "Sunday, Dec 13 to Tuesday, Dec 15",
+    "text": "IRIE FM and the Jamaica Observer reported on Dec 11 that the Met Service expects strong winds, possibly near gale force, over southern parishes and hilly areas from Sunday through Tuesday, from a low level jet stream over the Caribbean Sea. Sea conditions are expected to get worse off the south coast. This was reported as a forecast, not a named watch or warning. Take care on hilly roads and watch for fallen branches or debris, and ask your driver before you go.",
+    "source": "IRIE FM / Jamaica Observer, quoting the Met Service",
+    "url": "https://iriefm.net/strong-winds-to-affect-jamaica-early-next-week/"
+   }
+  ],
+  "none": "We could not open a fresh copy of the Met Service alert page this run (Dec 13, 5:05 AM Jamaica time). Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found in news reports (Dec 12, 4:58 AM Jamaica time). The Gleaner reported on Dec 11 that the regulator is acting on Westmoreland power complaints, including frequent outages in Negril and Savanna la Mar. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage and no large outage was found on the JPS news page or in news reports (Dec 13, 5:05 AM Jamaica time). The Gleaner reported on Dec 11 that the regulator is acting on Westmoreland power complaints, including frequent outages in Negril and Savanna la Mar. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

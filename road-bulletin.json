@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-16T09:58:44.000Z",
- "editionStart": "2026-12-16",
- "editionEnd": "2026-12-22",
+ "checkedAt": "2026-12-17T09:53:28.000Z",
+ "editionStart": "2026-12-17",
+ "editionEnd": "2026-12-23",
  "notices": [
   {
    "id": "great-river",
@@ -39,12 +39,12 @@
    ],
    "date": "Dec 7",
    "status": "Full access was due Dec 15, not yet confirmed",
-   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. As of this check on Dec 16 we found no report confirming the road is fully open again, so single lane traffic and delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
+   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. The Observer reported on Dec 16 that the local MP said traffic flow through Lucea has improved and that a Government minister said the road works there should finish soon. As of this check on Dec 17 we found no report confirming the road is fully open again, so delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
    "source": "NWA",
    "url": "https://nwa.gov.jm/news/traffic-delays-for-seaview-drive-lucea-hanover/",
    "second": [
-    "Gleaner report, Dec 8",
-    "https://jamaica-gleaner.com/article/news/20261208/nwa-advises-motorists-traffic-delays-lucea"
+    "Observer, Dec 16: traffic improving, works to finish soon",
+    "https://www.jamaicaobserver.com/2026/12/16/listening-govt-tells-negril/"
    ]
   },
   {
@@ -64,6 +64,24 @@
    "text": "The Gleaner reported on Dec 3 that Hopewell residents described daily traffic congestion in the town, worst at peak times, saying a trip through town that should take about 15 minutes can take 45 minutes to an hour. Residents blamed taxis and buses loading on the main road. This is a single report, not a closure notice. Hopewell is on the Montego Bay to Negril road, so allow extra time at peak hours.",
    "source": "Jamaica Gleaner (single report)",
    "url": "https://jamaica-gleaner.com/article/news/20261203/hopewell-residents-want-transport-centre-reopened-ease-daily-traffic"
+  },
+  {
+   "id": "negril-potholes",
+   "type": "pothole",
+   "title": "Negril: Norman Manley Boulevard potholes",
+   "area": "Westmoreland",
+   "point": [
+    -78.335,
+    18.305
+   ],
+   "trips": [
+    "west"
+   ],
+   "date": "Dec 16",
+   "status": "Potholes reported, patching due soon",
+   "text": "The Observer reported on Dec 16 that the local MP said potholes on Norman Manley Boulevard heading toward Orange Bay have caused burst tyres and damaged rims, and that patching is to begin shortly after talks with the NWA. No start date was given. Water pipe work was also shown on Norman Manley Boulevard in Negril. This is a single report. Ask your driver to take it slowly on the Negril end.",
+   "source": "Jamaica Observer (single report)",
+   "url": "https://www.jamaicaobserver.com/2026/12/16/listening-govt-tells-negril/"
   },
   {
    "id": "negril-flood",
@@ -162,7 +180,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 16, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 17, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -307,7 +325,7 @@
  "briefings": {
   "west": {
    "tipTitle": "Main bottleneck: Great River to Lucea",
-   "daytip": "The NWA said full access on Seaview Drive in Lucea would return on Dec 15, but no report yet confirms it, so delays may continue. Ask your driver about Lucea, Great River and Hopewell at peak hours, or the NWA's suggested route through Savanna la Mar.",
+   "daytip": "Full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic there has improved. Ask your driver about Lucea, Great River and Hopewell at peak hours, or the NWA's suggested route through Savanna la Mar. Potholes are reported on Norman Manley Boulevard in Negril.",
    "returntip": "Lucea is a two way pinch point. Full access on Seaview Drive was due Dec 15 but is not yet confirmed. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -325,16 +343,26 @@
   }
  },
  "today": [
-  "Montego Bay to Negril: full access on Seaview Drive in Lucea was due Dec 15, but no report yet confirms it. Allow extra time and ask your driver about Lucea, Great River, Hopewell or the NWA route through Savanna la Mar.",
-  "Near MBJ, the airport still asks travellers to allow extra time for road works, and expects Dec 19 to be one of its busiest days. The new Perimeter Road from Ironshore to Fairfield is open. In Ocho Rios, Market Street is closed to vehicles until Jan 2 (IRIE FM).",
-  "Weather: the Met Service alert page could not be reached, and no current Met Service watch or warning was found in the news; check metservice.gov.jm. No planned or large JPS outage was found on travel routes (checked Dec 16, 4:58 AM Jamaica time)."
+  "Montego Bay to Negril: full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic has improved (Observer, Dec 16). Allow extra time and ask your driver about Lucea, Great River and Hopewell. Potholes are reported on Norman Manley Boulevard in Negril.",
+  "Near MBJ, the airport asks travellers to allow extra time for road works and expects Dec 19 to be one of its busiest days. The new Perimeter Road from Ironshore to Fairfield is open. In Ocho Rios, Market Street is closed to vehicles until Jan 2 (IRIE FM).",
+  "Weather: the Met Service has a strong wind and large waves advisory for south coast waters until 10:00 AM today, so check south coast boat trips with the operator. No planned or large JPS outage was found on travel routes (checked Dec 17, 4:53 AM Jamaica time)."
  ],
  "weather": {
-  "items": [],
-  "none": "The Met Service alert page could not be reached at this check (Dec 16, 4:58 AM Jamaica time). News reports quoting the Met Service showed no current watch, warning or advisory; the strong wind forecast for Dec 13 to Dec 15 has ended. Check metservice.gov.jm or ask your host or driver before you go."
+  "items": [
+   {
+    "title": "Strong Wind and Large Waves Advisory",
+    "area": "South coast waters, Morant Bank and Pedro Bank",
+    "date": "Dec 16",
+    "time": "Issued Dec 16, 3:28 PM, until Dec 17, 10:00 AM Jamaica time",
+    "text": "The Met Service advisory says winds of 25 to 34 knots and waves up to 3 metres are expected offshore along the south coast, and sea conditions for small boats will become dangerous. If you have a boat trip on the south coast this morning, check with the operator before you go. This advisory does not cover north coast waters.",
+    "source": "Meteorological Service of Jamaica",
+    "url": "https://alert.metservice.gov.jm/capfeed.php"
+   }
+  ],
+  "none": "The Met Service alert page was checked (Dec 17, 4:53 AM Jamaica time). Besides the south coast sea advisory above, it showed no other watch, warning or advisory. Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports or on the JPS website (Dec 16, 4:58 AM Jamaica time). The Observer reported wind related outages in Manchester on Dec 15. JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
+  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports or on the JPS website (Dec 17, 4:53 AM Jamaica time). JPS posts planned outages on its X page (@myJPSonline) and in the MyJPS app, which we could not check. Ask your host before you go."
  }
 }

@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-18T09:59:01.000Z",
- "editionStart": "2026-12-18",
- "editionEnd": "2026-12-24",
+ "checkedAt": "2026-12-19T09:54:11.000Z",
+ "editionStart": "2026-12-19",
+ "editionEnd": "2026-12-25",
  "notices": [
   {
    "id": "great-river",
@@ -39,7 +39,7 @@
    ],
    "date": "Dec 7",
    "status": "Full access was due Dec 15, not yet confirmed",
-   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. The Observer reported on Dec 16 that the local MP said traffic flow through Lucea has improved and that a Government minister said the road works there should finish soon. As of this check on Dec 18 we found no report confirming the road is fully open again, so delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
+   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. The Observer reported on Dec 16 that the local MP said traffic flow through Lucea has improved and that a Government minister said the road works there should finish soon. As of this check on Dec 19 we found no report confirming the road is fully open again, so delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
    "source": "NWA",
    "url": "https://nwa.gov.jm/news/traffic-delays-for-seaview-drive-lucea-hanover/",
    "second": [
@@ -180,7 +180,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 18, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 19, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -199,9 +199,36 @@
    ],
    "date": "Dec 10",
    "status": "Airport asks for extra time",
-   "text": "The Gleaner reported on Dec 10 that Sangster International Airport asks travellers to allow extra time because of ongoing road projects across Montego Bay. A new Western Access Road entrance and exit off Godfrey Dyer Boulevard is due to open ahead of the winter season, but no opening date was given. Drivers collecting arriving passengers are asked to use the short term parking lot instead of circling the access roads. The airport expects Dec 19 and Dec 26 to be among the busiest days.",
+   "text": "The Gleaner reported on Dec 10 that Sangster International Airport asks travellers to allow extra time because of ongoing road projects across Montego Bay. A new Western Access Road entrance and exit off Godfrey Dyer Boulevard is due to open ahead of the winter season, but no opening date was given. Drivers collecting arriving passengers are asked to use the short term parking lot instead of circling the access roads. The airport expects Dec 19 and Dec 26 to be among the busiest days. The St. James Municipal Corporation said on Dec 16 that tour operators will start using the airport's new entrances and exits with the Perimeter Road to move visitors to Freeport, St. Ann and Negril (Observer, Dec 18).",
    "source": "Jamaica Gleaner",
-   "url": "https://jamaica-gleaner.com/article/news/20261210/ready-winter-rush"
+   "url": "https://jamaica-gleaner.com/article/news/20261210/ready-winter-rush",
+   "second": [
+    "Observer, Dec 18: Montego Bay Christmas traffic plan",
+    "https://www.jamaicaobserver.com/2026/12/18/traffic-changes-announced-mobay-christmas-2026/"
+   ]
+  },
+  {
+   "id": "freeport",
+   "type": "work",
+   "title": "Freeport corridor, Montego Bay",
+   "area": "St. James",
+   "point": [
+    -77.937,
+    18.462
+   ],
+   "trips": [
+    "west",
+    "north"
+   ],
+   "date": "Dec 18",
+   "status": "Leave 30 to 60 minutes early, Dec 18 to 24",
+   "text": "The Observer, citing JIS, reported on Dec 18 that the Montego Bay mayor asked motorists to allow extra travel time on the Freeport corridor, including the Freeport Wharf area, from Dec 18 to Dec 24, and to leave half an hour to an hour earlier. Work on West Green Avenue and around Catherine Hall continues through the holidays. The mayor said no blockages or closures are expected there. Police will manage traffic in the Fairview area and Montego Bay town centre.",
+   "source": "Jamaica Observer / JIS",
+   "url": "https://www.jamaicaobserver.com/2026/12/18/motorists-urged-allocate-travel-time-along-freeport-corridor/",
+   "second": [
+    "Observer, Dec 18: Montego Bay Christmas traffic plan",
+    "https://www.jamaicaobserver.com/2026/12/18/traffic-changes-announced-mobay-christmas-2026/"
+   ]
   },
   {
    "id": "south",
@@ -293,14 +320,14 @@
    "trips": [
     "north"
    ],
-   "date": "Nov 18",
-   "status": "Congestion / works reported",
-   "text": "JIS reports traffic measures linked to the Western Water Resilience project on the Elegant Corridor. The Observer reported slowdowns around Coral Gardens and showed a pile-up on Rose Hall main road. This is not a closure notice.",
-   "source": "Jamaica Information Service",
-   "url": "https://jis.gov.jm/traffic-management-plan-being-implemented-to-ease-congestion-in-st-james/",
+   "date": "Dec 18",
+   "status": "Two lanes restored, works pause Dec 23 to Jan 4",
+   "text": "The Observer, citing JIS, reported on Dec 18 that the St. James Municipal Corporation said lane restrictions on the Elegant Corridor near Coyaba and Greenwood were being adjusted from Dec 16, restoring travel to two lanes. Work on the Western Water Resilience project at Greenwood and Coyaba is to stop from Dec 23 to Jan 4. Earlier reports flagged slowdowns around Coral Gardens and Rose Hall. This is not a closure notice.",
+   "source": "Jamaica Observer / JIS",
+   "url": "https://www.jamaicaobserver.com/2026/12/18/traffic-changes-announced-mobay-christmas-2026/",
    "second": [
-    "Nov 16 traffic report",
-    "https://www.jamaicaobserver.com/2026/11/16/resources-needed-fight-traffic-snarls-says-mobay-cop/"
+    "JIS traffic plan, Nov 18",
+    "https://jis.gov.jm/traffic-management-plan-being-implemented-to-ease-congestion-in-st-james/"
    ]
   },
   {
@@ -347,13 +374,13 @@
  "briefings": {
   "west": {
    "tipTitle": "Main bottleneck: Great River to Lucea",
-   "daytip": "Full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic there has improved. Ask your driver about Lucea, Great River and Hopewell at peak hours, or the NWA's suggested route through Savanna la Mar. Potholes are reported on Norman Manley Boulevard in Negril.",
+   "daytip": "Full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic there has improved. In Montego Bay, the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24. Ask your driver about Lucea, Great River and Hopewell at peak hours. Potholes are reported on Norman Manley Boulevard in Negril.",
    "returntip": "Lucea is a two way pinch point. Full access on Seaview Drive was due Dec 15 but is not yet confirmed. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
   "north": {
    "tipTitle": "Check Rose Hall first",
-   "daytip": "Recent reports flag congestion around Ironshore and Coral Gardens near MBJ, and the airport asks travellers to allow extra time. The new Perimeter Road from Ironshore to Fairfield is open; police warn drivers not to stop there at night for anyone flashing a light. Police call the Mammee Bay roundabout near Ocho Rios accident prone after a deadly crash on Dec 16. In Ocho Rios, Market Street is closed to vehicles until Jan 2.",
+   "daytip": "Two lanes are back on the Elegant Corridor near Coyaba and Greenwood, and the airport asks travellers to allow extra time. The new Perimeter Road from Ironshore to Fairfield is open; police warn drivers not to stop there at night for anyone flashing a light. Police call the Mammee Bay roundabout near Ocho Rios accident prone after a deadly crash on Dec 16. In Ocho Rios, Market Street is closed to vehicles until Jan 2.",
    "returntip": "Ask your driver to recheck the Rose Hall and Ironshore approach to MBJ. No current closure farther east to Ocho Rios was verified in this snapshot.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -365,16 +392,16 @@
   }
  },
  "today": [
-  "Montego Bay to Negril: full access on Seaview Drive in Lucea was due Dec 15 and is still not confirmed, though the local MP says traffic has improved (Observer, Dec 16). Allow extra time and ask your driver about Lucea, Great River and Hopewell. Potholes are reported on Norman Manley Boulevard in Negril.",
-  "Near MBJ, the airport expects Dec 19 to be one of its busiest days, so allow extra time. On the new Perimeter Road, police say do not stop at night for anyone flashing a light (Gleaner, Dec 17). Toward Ocho Rios, police call the Mammee Bay roundabout accident prone after a deadly crash on Dec 16.",
-  "Weather and power: the Met Service alert page shows no active watch, warning or advisory, and the south coast sea advisory has ended. No planned or large JPS outage was found in news reports on travel routes (checked Dec 18, 4:58 AM Jamaica time)."
+  "Montego Bay to Negril: full access on Seaview Drive in Lucea was due Dec 15 and is still not confirmed, though the local MP says traffic has improved. Allow extra time and ask your driver about Lucea, Great River and Hopewell. Potholes are reported on Norman Manley Boulevard in Negril.",
+  "Around Montego Bay, the airport expects today, Dec 19, to be one of its busiest days, and the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24 (Observer, Dec 18). Two lanes are back on the Elegant Corridor near Rose Hall. Toward Ocho Rios, take care at the Mammee Bay roundabout.",
+  "Weather and power: the Met Service alert page shows no active watch, warning or advisory. No planned or large JPS outage was found in news reports on travel routes (checked Dec 19, 4:55 AM Jamaica time)."
  ],
  "weather": {
   "items": [],
-  "none": "The Met Service alert page was checked (Dec 18, 4:58 AM Jamaica time) and showed no active watch, warning or advisory. The south coast sea advisory ended on Dec 17. No other weather alert was found in news reports. Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "The Met Service alert page was checked (Dec 19, 4:55 AM Jamaica time) and showed no active watch, warning or advisory. No weather alert was found in news reports. Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 18, 4:58 AM Jamaica time). The JPS website could not be opened in this check, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
+  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 19, 4:55 AM Jamaica time). The JPS outages page listed no outages, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
  }
 }

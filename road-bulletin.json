@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-21T09:58:36.000Z",
- "editionStart": "2026-12-21",
- "editionEnd": "2026-12-27",
+ "checkedAt": "2026-12-22T09:53:22.000Z",
+ "editionStart": "2026-12-22",
+ "editionEnd": "2026-12-28",
  "notices": [
   {
    "id": "great-river",
@@ -231,6 +231,25 @@
    ]
   },
   {
+   "id": "mobay-grand-market",
+   "type": "work",
+   "title": "Montego Bay: Grand Market, Dec 24",
+   "area": "St. James",
+   "point": [
+    -77.919,
+    18.471
+   ],
+   "trips": [
+    "west",
+    "north"
+   ],
+   "date": "Dec 22",
+   "status": "Sam Sharpe Square and St. James Street closed to vehicles for Grand Market, Dec 24",
+   "text": "The Gleaner reported on Dec 22 that the Montego Bay mayor said Sam Sharpe Square and St. James Street will be closed to vehicles during Grand Market on Dec 24, with police setting other routes. Vendors must finish by 2 a.m. and the square is to be cleared for cleanup. The Christmas Market runs to Jan 1 with those streets open. Work at West Green and Catherine Hall continues with no road closures. If your pickup or stop is in downtown Montego Bay on Dec 24, ask your driver about the best way in.",
+   "source": "Jamaica Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261222/mobay-maps-grand-market-traffic-changes"
+  },
+  {
    "id": "south",
    "type": "highway",
    "title": "Southern Coastal Highway",
@@ -374,7 +393,7 @@
  "briefings": {
   "west": {
    "tipTitle": "Main bottleneck: Great River to Lucea",
-   "daytip": "Full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic there has improved. In Montego Bay, the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24. Ask your driver about Lucea, Great River and Hopewell at peak hours. Potholes are reported on Norman Manley Boulevard in Negril.",
+   "daytip": "Full access on Seaview Drive in Lucea was due Dec 15 and is not yet confirmed, though the local MP says traffic there has improved. In Montego Bay, the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24. On Dec 24, Sam Sharpe Square and St. James Street in downtown Montego Bay close to vehicles for Grand Market. Ask your driver about Lucea, Great River and Hopewell at peak hours. Potholes are reported on Norman Manley Boulevard in Negril.",
    "returntip": "Lucea is a two way pinch point. Full access on Seaview Drive was due Dec 15 but is not yet confirmed. Ask your driver to check Lucea, Great River and Hopewell before setting your pickup time for MBJ.",
    "sunday": "St. James patching is also planned mainly on Sundays."
   },
@@ -393,15 +412,15 @@
  },
  "today": [
   "Montego Bay to Negril: full access on Seaview Drive in Lucea was due Dec 15 and is still not confirmed, though the local MP says traffic has improved. Allow extra time and ask your driver about Lucea, Great River and Hopewell. Potholes are reported on Norman Manley Boulevard in Negril.",
-  "Around Montego Bay, the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24, and the airport asks travellers to allow extra time (Observer, Gleaner). Two lanes are back on the Elegant Corridor near Rose Hall. Toward Ocho Rios, take care at the Mammee Bay roundabout.",
-  "Weather and power: the Met Service alert page shows no active watch, warning or advisory. No planned or large JPS outage was found on travel routes (checked Dec 21, 4:58 AM Jamaica time)."
+  "Around Montego Bay, the mayor asks drivers to leave 30 to 60 minutes early on the Freeport corridor until Dec 24, and Sam Sharpe Square and St. James Street close to vehicles for Grand Market on Dec 24 (Observer, Gleaner). The airport asks travellers to allow extra time. Toward Ocho Rios, take care at the Mammee Bay roundabout.",
+  "Weather and power: the Met Service alert page shows no active watch, warning or advisory. No planned or large JPS outage was found on travel routes (checked Dec 22, 4:53 AM Jamaica time)."
  ],
  "weather": {
   "items": [],
-  "none": "The Met Service alert page was checked (Dec 21, 4:58 AM Jamaica time) and showed no active watch, warning or advisory. No weather alert was found in news reports. Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "The Met Service alert page was checked (Dec 22, 4:53 AM Jamaica time) and showed no active watch, warning or advisory. No weather alert was found in news reports. Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 21, 4:58 AM Jamaica time). The JPS outages page listed no outages, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
+  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 22, 4:53 AM Jamaica time). The JPS outages page listed no outages, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
  }
 }

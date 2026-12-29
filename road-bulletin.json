@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-28T09:58:19.000Z",
- "editionStart": "2026-12-28",
- "editionEnd": "2027-01-03",
+ "checkedAt": "2026-12-29T09:53:33.000Z",
+ "editionStart": "2026-12-29",
+ "editionEnd": "2027-01-04",
  "notices": [
   {
    "id": "great-river",
@@ -39,7 +39,7 @@
    ],
    "date": "Dec 7",
    "status": "Full access was due Dec 15, not yet confirmed",
-   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. The Observer reported on Dec 16 that the local MP said traffic flow through Lucea has improved and that a Government minister said the road works there should finish soon. On Dec 24 the Observer reported a Government minister saying completion of the Seaview Drive works is being sped up, which suggests the work is not yet finished. As of this check on Dec 28 we found no report confirming the road is fully open again, so delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
+   "text": "The NWA said on Dec 7 that Seaview Drive, the main way into Lucea, was down to single lane access while the contractor finished a concrete road, and that motorists were experiencing significant delays. Its Dec 2 notice said full access would return on Tuesday, Dec 15. The Observer reported on Dec 16 that the local MP said traffic flow through Lucea has improved and that a Government minister said the road works there should finish soon. On Dec 24 the Observer reported a Government minister saying completion of the Seaview Drive works is being sped up, which suggests the work is not yet finished. As of this check on Dec 29 we found no report confirming the road is fully open again, so delays may continue. While single lane rules apply, traffic entering Lucea from the Riley Bridge direction is sent through Malcolm Heights, and traffic leaving Lucea toward Riley Bridge uses Seaview Drive. For Negril to Montego Bay the NWA suggests going through Savanna la Mar, Mackfield and Shettlewood to rejoin the Reading main road in St. James, or the reverse. For Negril to Hanover it suggests Glasgow, Kingsvale and Kendal to rejoin the Green Island main road. Allow extra time in both directions and confirm your pickup time with your driver.",
    "source": "NWA",
    "url": "https://nwa.gov.jm/news/traffic-delays-for-seaview-drive-lucea-hanover/",
    "second": [
@@ -180,7 +180,7 @@
    ],
    "date": "Nov 13",
    "status": "Works: finish targets reported",
-   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 28, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
+   "text": "The Gleaner reported the St. James mayor saying the Blue Diamond widening at Ironshore is due to finish by the end of November and the Catherine Hall works by early December. These are targets, not confirmed finishes. As of Dec 29, we found no report confirming that the Blue Diamond widening has finished. Allow extra time for the airport at weekday peaks.",
    "source": "Jamaica Gleaner",
    "url": "https://jamaica-gleaner.com/article/news/20261113/mobay-roads-clear-major-works-targeted-completion-ahead-christmas-rush"
   },
@@ -375,14 +375,14 @@
  "today": [
   "Montego Bay to Negril: full access on Seaview Drive in Lucea is still not confirmed, and the Government says it is speeding up the work. Allow extra time and ask your driver about Lucea, Great River and Hopewell.",
   "MBJ airport still asks travellers to allow extra time because of Montego Bay roadworks. Drivers collecting passengers are asked to use the short term parking lot.",
-  "The Met Service showed no active weather alerts, and no planned or large JPS outage was found on travel routes (checked Dec 28, 4:58 AM Jamaica time)."
+  "The Met Service showed no active weather alerts, and no planned or large JPS outage was found on travel routes (checked Dec 29, 4:53 AM Jamaica time)."
  ],
  "weather": {
   "items": [],
-  "none": "The Met Service alert page was checked (Dec 28, 4:58 AM Jamaica time) and showed no active watch, warning or advisory. Check metservice.gov.jm or ask your host or driver before you go."
+  "none": "The Met Service alert page was checked (Dec 29, 4:53 AM Jamaica time) and showed no active watch, warning or advisory. Check metservice.gov.jm or ask your host or driver before you go."
  },
  "power": {
   "items": [],
-  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 28, 4:58 AM Jamaica time). The JPS outages page listed no outages, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
+  "none": "No planned outage and no large outage was found for St. James, Hanover, Westmoreland, Trelawny, St. Ann, Portland or Kingston in news reports (Dec 29, 4:53 AM Jamaica time). The JPS news page listed no outages, and its X page (@myJPSonline) and the MyJPS app could not be checked. Check jpsco.com or ask your host before you go."
  }
 }
